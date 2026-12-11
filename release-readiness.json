@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "checked_on": "2026-12-11",
   "baseline_report_date": "2026-11-12",
   "research_main_sha": "de6fd8901f4dbe5ee39ab2b5fb465ee99b071b87",
@@ -409,6 +409,38 @@
       },
       "status": "pending",
       "required": true
+    },
+    {
+      "id": "data_audit",
+      "owner": "fanrunkun1",
+      "title": {
+        "ko": "데이터 분할과 중복 근거",
+        "en": "Data split and overlap evidence",
+        "zh": "数据划分及重叠证据"
+      },
+      "detail": {
+        "ko": "병변 중복 제외 분석과 Derma 중복 근거를 고정 커밋 및 실행 파일에 연결하고 원 테스트와 제외 결과를 병기한다.",
+        "en": "Link lesion-exclusion and Derma-overlap audits to fixed commits and result files; show original and exclusion results together.",
+        "zh": "将病变排除分析与Derma重叠记录连接到固定提交和结果文件，并列展示完整测试与排除重叠结果。"
+      },
+      "status": "pending",
+      "required": true
+    },
+    {
+      "id": "controls",
+      "owner": "fanrunkun1",
+      "title": {
+        "ko": "후속 원인 분리 대조",
+        "en": "Follow-up causal controls",
+        "zh": "后续因素分离对照"
+      },
+      "detail": {
+        "ko": "추가 연구 시 고정 설정의 무클리핑 무잡음, 클리핑만, 클리핑과 잡음 대조를 먼저 설계한다. 기존 연구의 완료 결과가 아니다.",
+        "en": "For follow-up research, first plan fixed-setting controls with no clipping/no noise, clipping only, and clipping plus noise. Not a completed experiment.",
+        "zh": "后续研究先设计固定配置下无裁剪无噪声、仅裁剪、裁剪加噪声对照；不标记为已完成实验。"
+      },
+      "status": "pending",
+      "required": false
     }
   ],
   "sources": [
@@ -436,5 +468,7 @@
       },
       "url": "https://github.com/jasonventus/medfl/tree/fe80cc9133e3deda43ffbde5f15fcf91f1308da1"
     }
-  ]
+  ],
+  "source_sha256": "79d449f2852213d49a4794658c2b68a14f1ff61b56a2e1471786cf80cb6be896",
+  "iteration": "2026-12-11-evidence-hardening"
 }

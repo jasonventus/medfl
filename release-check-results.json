@@ -1,23 +1,45 @@
 {
-  "schema": 1,
+  "schema": 2,
   "checked_on": "2026-12-11",
-  "checks_passed": 109,
-  "checks_total": 109,
+  "checks_passed": 122,
+  "checks_total": 122,
   "summary_consistent": true,
   "submission_ready": false,
+  "github_checked": false,
   "blocking_tasks": [
     "manuscript",
     "member_review",
     "privacy",
     "ethics",
     "authors",
-    "availability"
+    "availability",
+    "data_audit"
   ],
+  "effective_statuses": {
+    "manuscript": "pending",
+    "member_review": "pending",
+    "privacy": "pending",
+    "ethics": "pending",
+    "authors": "pending",
+    "availability": "pending",
+    "data_audit": "pending",
+    "controls": "pending"
+  },
   "isic_retention_recomputed_pct": 42.13,
-  "verification_scope": "summary arithmetic and review metadata only; no training or accountant rerun",
+  "source_sha256": "79d449f2852213d49a4794658c2b68a14f1ff61b56a2e1471786cf80cb6be896",
+  "verification_scope": "pinned published summary and optional live approvals; raw seed results and accountant states not reproduced",
+  "problems": [],
   "checks": [
     {
-      "name": "twelve_named_methods",
+      "name": "schema_version",
+      "passed": true
+    },
+    {
+      "name": "pinned_source_identity",
+      "passed": true
+    },
+    {
+      "name": "all_methods_equal_pinned_source",
       "passed": true
     },
     {
@@ -49,7 +71,7 @@
       "passed": true
     },
     {
-      "name": "B0_minority_arithmetic",
+      "name": "B0_minority_mean",
       "passed": true
     },
     {
@@ -81,7 +103,7 @@
       "passed": true
     },
     {
-      "name": "B1_minority_arithmetic",
+      "name": "B1_minority_mean",
       "passed": true
     },
     {
@@ -113,7 +135,7 @@
       "passed": true
     },
     {
-      "name": "B2_minority_arithmetic",
+      "name": "B2_minority_mean",
       "passed": true
     },
     {
@@ -145,7 +167,7 @@
       "passed": true
     },
     {
-      "name": "B3_minority_arithmetic",
+      "name": "B3_minority_mean",
       "passed": true
     },
     {
@@ -177,7 +199,7 @@
       "passed": true
     },
     {
-      "name": "B4_minority_arithmetic",
+      "name": "B4_minority_mean",
       "passed": true
     },
     {
@@ -209,7 +231,7 @@
       "passed": true
     },
     {
-      "name": "B5_minority_arithmetic",
+      "name": "B5_minority_mean",
       "passed": true
     },
     {
@@ -241,7 +263,7 @@
       "passed": true
     },
     {
-      "name": "P1_minority_arithmetic",
+      "name": "P1_minority_mean",
       "passed": true
     },
     {
@@ -273,7 +295,7 @@
       "passed": true
     },
     {
-      "name": "P1-block_minority_arithmetic",
+      "name": "P1-block_minority_mean",
       "passed": true
     },
     {
@@ -305,7 +327,7 @@
       "passed": true
     },
     {
-      "name": "P2_minority_arithmetic",
+      "name": "P2_minority_mean",
       "passed": true
     },
     {
@@ -337,7 +359,7 @@
       "passed": true
     },
     {
-      "name": "P2-PCA_minority_arithmetic",
+      "name": "P2-PCA_minority_mean",
       "passed": true
     },
     {
@@ -369,7 +391,7 @@
       "passed": true
     },
     {
-      "name": "P2-LA_minority_arithmetic",
+      "name": "P2-LA_minority_mean",
       "passed": true
     },
     {
@@ -401,31 +423,35 @@
       "passed": true
     },
     {
-      "name": "P1-block+LA_minority_arithmetic",
+      "name": "P1-block+LA_minority_mean",
       "passed": true
     },
     {
-      "name": "isic_retention_arithmetic",
+      "name": "isic_retention",
       "passed": true
     },
     {
-      "name": "privacy_scope_is_not_global_certification",
+      "name": "privacy_scope",
       "passed": true
     },
     {
-      "name": "no_new_training_claim",
+      "name": "new_training_not_claimed",
       "passed": true
     },
     {
-      "name": "source_pinned",
+      "name": "research_main_sha",
       "passed": true
     },
     {
-      "name": "unique_task_ids",
+      "name": "research_evidence_sha",
       "passed": true
     },
     {
-      "name": "submission_gates_present",
+      "name": "unique_tasks",
+      "passed": true
+    },
+    {
+      "name": "required_gates",
       "passed": true
     },
     {
@@ -433,7 +459,15 @@
       "passed": true
     },
     {
+      "name": "manuscript_owner",
+      "passed": true
+    },
+    {
       "name": "member_review_status",
+      "passed": true
+    },
+    {
+      "name": "member_review_owner",
       "passed": true
     },
     {
@@ -441,7 +475,15 @@
       "passed": true
     },
     {
+      "name": "privacy_owner",
+      "passed": true
+    },
+    {
       "name": "ethics_status",
+      "passed": true
+    },
+    {
+      "name": "ethics_owner",
       "passed": true
     },
     {
@@ -449,7 +491,31 @@
       "passed": true
     },
     {
+      "name": "authors_owner",
+      "passed": true
+    },
+    {
       "name": "availability_status",
+      "passed": true
+    },
+    {
+      "name": "availability_owner",
+      "passed": true
+    },
+    {
+      "name": "data_audit_status",
+      "passed": true
+    },
+    {
+      "name": "data_audit_owner",
+      "passed": true
+    },
+    {
+      "name": "controls_status",
+      "passed": true
+    },
+    {
+      "name": "controls_owner",
       "passed": true
     }
   ]

@@ -84,3 +84,15 @@ English: Reflects Fan Runkun’s Fed-ISIC rounds 2–3 submission. Human review 
 English: Edit release-readiness.json, run `python sync-release-page.py`, then `python sync-release-page.py --check`. The page is self-contained and must be synchronized before committing.
 
 中文：修改release-readiness.json后，执行`python sync-release-page.py`同步页面，再执行`python sync-release-page.py --check`确认一致后提交。
+
+
+## Evidence hardening · 근거 보완 · 证据强化
+
+[한국어 English 中文](EVIDENCE_HARDENING.md) · [Evidence index](evidence-index.json) · [Privacy audit template](privacy-audit-template.json)
+
+Run `python run-project-checks.py` before committing. A source-consistent summary is not independent experimental reproduction. A typed review receipt cannot establish approval; `python release-check.py --github --require-ready` verifies live reviews and blocks unconfirmed tasks.
+
+한국어: 공개 원본 일치와 실제 승인 확인을 구분합니다. 원시 실험 및 회계 상태는 추가 검토가 필요합니다.
+中文：区分公开来源一致与真实复核通过；原始实验及隐私状态仍需进一步核验。
+
+Website build: `python tools/build_site.py` now includes the release entry automatically. Then run `python sync-release-page.py` and `python run-project-checks.py`.

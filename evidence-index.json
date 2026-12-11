@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "id": "isic_summary",
+      "repository": "jasonventus/healthcare-ai-project05",
+      "commit": "b24f91f554e6e998fb79f4af87edb4a7ca275f5e",
+      "path": "src/runs_fedisic/round4_isic_summary/main.csv",
+      "sha256": null,
+      "level": "raw_summary_not_reproduced",
+      "owner": "fanrunkun1"
+    },
+    {
+      "id": "class_cost",
+      "repository": "jasonventus/healthcare-ai-project05",
+      "commit": "84ab6a2e9433db4023fe40629eff7814c2d09043",
+      "path": "src/runs_fedisic/round3_summary/per_class_dp_cost.csv",
+      "sha256": null,
+      "level": "raw_summary_not_reproduced",
+      "owner": "fanrunkun1"
+    },
+    {
+      "id": "pathmnist",
+      "repository": "jasonventus/healthcare-ai-project05",
+      "commit": "edeec2bf2aaa66a0dd082ed0d1d308884229a34d",
+      "path": "src/runs_fedisic/round11b_more_encoders/metrics.json",
+      "sha256": null,
+      "level": "recorded_not_reproduced",
+      "owner": "fanrunkun1"
+    },
+    {
+      "id": "lesion_exclusion",
+      "repository": "jasonventus/healthcare-ai-project05",
+      "commit": null,
+      "path": null,
+      "sha256": null,
+      "level": "report_only_locate_original",
+      "owner": "fanrunkun1"
+    },
+    {
+      "id": "privacy_accountant",
+      "repository": "jasonventus/healthcare-ai-project05",
+      "commit": null,
+      "path": null,
+      "sha256": null,
+      "level": "per_node_states_required",
+      "owner": "guo03122-commits"
+    }
+  ],
+  "note": "Null fields mean not verified or not located. No patient records or image identifiers belong here."
+}
