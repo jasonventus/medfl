@@ -1,3 +1,15 @@
+# MedFL · 한국어 English 中文
+
+[연구 진행과 발표 준비](release.html?lang=ko) · [Progress and release preparation](release.html?lang=en) · [研究进度与发布准备](release.html?lang=zh)
+
+2026-12-11: 기존 실험 결과를 유지하고 근거 점검과 투고 준비 추적을 추가했습니다. 새 학습이나 임상 검증은 수행하지 않았습니다.
+
+2026-12-11: Added evidence checks and submission tracking while retaining existing experimental results. No new training or clinical validation was performed.
+
+2026-12-11：保留已有实验结果，增加证据核查和投稿事项跟踪；未重新训练或进行临床验证。
+
+See [iteration log](RESEARCH_UPDATE_20261211.md). Run `python release-check.py` and `python -m unittest test_release_check.py`. After regenerating the homepages with `python tools/build_site.py`, run `python apply-release-links.py` to retain the new entry points.
+
 # MedFL · 한국어 / English / 中文
 
 **https://jasonventus.github.io/medfl/**
