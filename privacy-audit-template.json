@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "status": "proposed_not_run",
+  "owner": "guo03122-commits",
+  "privacy_unit": {
+    "isic": "image/record",
+    "pathmnist": "image_tile",
+    "chest": "patient contribution conditional on one image per patient and verified splits"
+  },
+  "required_per_node": [
+    "run_id",
+    "seed",
+    "dataset_version",
+    "split_hash",
+    "sampling_probability",
+    "steps",
+    "clipping_threshold",
+    "noise_multiplier",
+    "accountant_version",
+    "rdp_orders",
+    "delta",
+    "unrounded_epsilon",
+    "checkpoint_accountant_state_hash"
+  ],
+  "required_composition": [
+    "class_counts",
+    "feature_statistics",
+    "adaptive_clipping",
+    "tuning",
+    "checkpoint_resume",
+    "repeated_seeds",
+    "method_comparisons",
+    "all_observable_releases"
+  ],
+  "raw_states": null,
+  "independent_reviewer": null,
+  "conclusion": "not_certified"
+}

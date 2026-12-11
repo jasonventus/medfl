@@ -1,3 +1,15 @@
+# MedFL · 한국어 English 中文
+
+[연구 진행과 발표 준비](release.html?lang=ko) · [Progress and release preparation](release.html?lang=en) · [研究进度与发布准备](release.html?lang=zh)
+
+2026-12-11: 기존 실험 결과를 유지하고 근거 점검과 투고 준비 추적을 추가했습니다. 새 학습이나 임상 검증은 수행하지 않았습니다.
+
+2026-12-11: Added evidence checks and submission tracking while retaining existing experimental results. No new training or clinical validation was performed.
+
+2026-12-11：保留已有实验结果，增加证据核查和投稿事项跟踪；未重新训练或进行临床验证。
+
+See [iteration log](RESEARCH_UPDATE_20261211.md). Run `python release-check.py` and `python -m unittest test_release_check.py`. After regenerating the homepages with `python tools/build_site.py`, run `python apply-release-links.py` to retain the new entry points.
+
 # MedFL · 한국어 / English / 中文
 
 **https://jasonventus.github.io/medfl/**
@@ -64,3 +76,23 @@ English: Reflects Fan Runkun’s Fed-ISIC rounds 2–3 submission. Human review 
 中文：已反映范润堃的 Fed-ISIC 第二、三轮提交，仍待人类复核，详细数值继续留在私有研究库。
 
 [변경 기록 / Update log / 修改日志](RESEARCH_UPDATE_20261103.md)
+
+## Updating the progress page · 진행판 갱신 · 更新进度页
+
+한국어: release-readiness.json을 수정한 뒤 `python sync-release-page.py`로 페이지를 갱신하고 `python sync-release-page.py --check`로 일치 여부를 확인합니다.
+
+English: Edit release-readiness.json, run `python sync-release-page.py`, then `python sync-release-page.py --check`. The page is self-contained and must be synchronized before committing.
+
+中文：修改release-readiness.json后，执行`python sync-release-page.py`同步页面，再执行`python sync-release-page.py --check`确认一致后提交。
+
+
+## Evidence hardening · 근거 보완 · 证据强化
+
+[한국어 English 中文](EVIDENCE_HARDENING.md) · [Evidence index](evidence-index.json) · [Privacy audit template](privacy-audit-template.json)
+
+Run `python run-project-checks.py` before committing. A source-consistent summary is not independent experimental reproduction. A typed review receipt cannot establish approval; `python release-check.py --github --require-ready` verifies live reviews and blocks unconfirmed tasks.
+
+한국어: 공개 원본 일치와 실제 승인 확인을 구분합니다. 원시 실험 및 회계 상태는 추가 검토가 필요합니다.
+中文：区分公开来源一致与真实复核通过；原始实验及隐私状态仍需进一步核验。
+
+Website build: `python tools/build_site.py` now includes the release entry automatically. Then run `python sync-release-page.py` and `python run-project-checks.py`.

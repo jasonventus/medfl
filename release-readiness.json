@@ -1,0 +1,474 @@
+{
+  "schema": 2,
+  "checked_on": "2026-12-11",
+  "baseline_report_date": "2026-11-12",
+  "research_main_sha": "de6fd8901f4dbe5ee39ab2b5fb465ee99b071b87",
+  "research_evidence_sha": "edeec2bf2aaa66a0dd082ed0d1d308884229a34d",
+  "public_base_sha": "fe80cc9133e3deda43ffbde5f15fcf91f1308da1",
+  "latest_existing_commit_date": "2026-11-09",
+  "open_prs_before_iteration": 7,
+  "new_training_performed": false,
+  "privacy_scope": "per_run_reported_not_release_certified",
+  "isic_retention_pct": 42.13,
+  "review_receipts": [],
+  "methods": {
+    "B0": {
+      "ba": [
+        73.86,
+        1.55
+      ],
+      "macro_f1": [
+        75.47,
+        0.69
+      ],
+      "df": [
+        67.88,
+        1.05
+      ],
+      "vasc": [
+        85.9,
+        6.75
+      ],
+      "minority_mean": [
+        76.89,
+        3.46
+      ],
+      "seeds": 3,
+      "epsilon": null,
+      "delta": null
+    },
+    "B1": {
+      "ba": [
+        19.32,
+        0.39
+      ],
+      "macro_f1": [
+        17.53,
+        0.57
+      ],
+      "df": [
+        2.22,
+        0.93
+      ],
+      "vasc": [
+        7.16,
+        1.3
+      ],
+      "minority_mean": [
+        4.69,
+        0.26
+      ],
+      "seeds": 3,
+      "epsilon": 2.9988,
+      "delta": 1e-05
+    },
+    "B2": {
+      "ba": [
+        61.08,
+        1.98
+      ],
+      "macro_f1": [
+        64.23,
+        2.72
+      ],
+      "df": [
+        52.12,
+        2.78
+      ],
+      "vasc": [
+        76.28,
+        6.75
+      ],
+      "minority_mean": [
+        64.2,
+        3.09
+      ],
+      "seeds": 3,
+      "epsilon": null,
+      "delta": null
+    },
+    "B3": {
+      "ba": [
+        22.94,
+        0.5
+      ],
+      "macro_f1": [
+        20.33,
+        0.4
+      ],
+      "df": [
+        0.0,
+        0.0
+      ],
+      "vasc": [
+        0.0,
+        0.0
+      ],
+      "minority_mean": [
+        0.0,
+        0.0
+      ],
+      "seeds": 3,
+      "epsilon": 2.9988,
+      "delta": 1e-05
+    },
+    "B4": {
+      "ba": [
+        30.6,
+        1.44
+      ],
+      "macro_f1": [
+        31.8,
+        1.45
+      ],
+      "df": [
+        2.42,
+        2.78
+      ],
+      "vasc": [
+        11.54,
+        6.93
+      ],
+      "minority_mean": [
+        6.98,
+        4.85
+      ],
+      "seeds": 3,
+      "epsilon": 2.9988,
+      "delta": 1e-05
+    },
+    "B5": {
+      "ba": [
+        29.56,
+        0.97
+      ],
+      "macro_f1": [
+        30.33,
+        1.01
+      ],
+      "df": [
+        1.82,
+        3.15
+      ],
+      "vasc": [
+        5.77,
+        0.0
+      ],
+      "minority_mean": [
+        3.79,
+        1.57
+      ],
+      "seeds": 3,
+      "epsilon": 3.0,
+      "delta": 1e-05
+    },
+    "P1": {
+      "ba": [
+        30.3,
+        1.32
+      ],
+      "macro_f1": [
+        31.63,
+        1.31
+      ],
+      "df": [
+        1.82,
+        1.82
+      ],
+      "vasc": [
+        11.54,
+        6.93
+      ],
+      "minority_mean": [
+        6.68,
+        4.35
+      ],
+      "seeds": 3,
+      "epsilon": 2.9988,
+      "delta": 1e-05
+    },
+    "P1-block": {
+      "ba": [
+        22.38,
+        0.79
+      ],
+      "macro_f1": [
+        22.19,
+        0.31
+      ],
+      "df": [
+        0.61,
+        1.05
+      ],
+      "vasc": [
+        0.64,
+        1.11
+      ],
+      "minority_mean": [
+        0.62,
+        0.54
+      ],
+      "seeds": 3,
+      "epsilon": 2.9988,
+      "delta": 1e-05
+    },
+    "P2": {
+      "ba": [
+        17.06,
+        1.19
+      ],
+      "macro_f1": [
+        15.12,
+        0.95
+      ],
+      "df": [
+        0.0,
+        0.0
+      ],
+      "vasc": [
+        0.0,
+        0.0
+      ],
+      "minority_mean": [
+        0.0,
+        0.0
+      ],
+      "seeds": 3,
+      "epsilon": 2.7242,
+      "delta": 1e-05
+    },
+    "P2-PCA": {
+      "ba": [
+        15.93,
+        3.02
+      ],
+      "macro_f1": [
+        3.98,
+        1.26
+      ],
+      "df": [
+        37.58,
+        32.34
+      ],
+      "vasc": [
+        5.77,
+        6.93
+      ],
+      "minority_mean": [
+        21.67,
+        14.95
+      ],
+      "seeds": 3,
+      "epsilon": 2.2894,
+      "delta": 1e-05
+    },
+    "P2-LA": {
+      "ba": [
+        31.12,
+        1.78
+      ],
+      "macro_f1": [
+        32.16,
+        1.66
+      ],
+      "df": [
+        3.03,
+        3.78
+      ],
+      "vasc": [
+        13.46,
+        6.93
+      ],
+      "minority_mean": [
+        8.25,
+        5.36
+      ],
+      "seeds": 3,
+      "epsilon": 2.9024,
+      "delta": 1e-05
+    },
+    "P1-block+LA": {
+      "ba": [
+        23.5,
+        0.17
+      ],
+      "macro_f1": [
+        23.86,
+        0.83
+      ],
+      "df": [
+        0.61,
+        1.05
+      ],
+      "vasc": [
+        1.92,
+        3.33
+      ],
+      "minority_mean": [
+        1.26,
+        1.47
+      ],
+      "seeds": 3,
+      "epsilon": 2.9024,
+      "delta": 1e-05
+    }
+  },
+  "tasks": [
+    {
+      "id": "manuscript",
+      "owner": "fanrunkun1",
+      "title": {
+        "ko": "HIR 원고 수정",
+        "en": "Revise HIR manuscript",
+        "zh": "修订 HIR 论文"
+      },
+      "detail": {
+        "ko": "중복 병변 분석과 B3 클래스 붕괴 설명, 그림 표기 및 AI 사용 범위를 원고에 반영하고 변경 대조표를 남긴다.",
+        "en": "Integrate lesion-overlap analysis, B3 class collapse, figure labels and AI-use scope; retain a revision matrix.",
+        "zh": "补入病变重叠分析、B3类别崩塌、图示标注与AI使用范围，保留修订对照表。"
+      },
+      "status": "pending",
+      "required": true
+    },
+    {
+      "id": "member_review",
+      "owner": "jasonventus",
+      "title": {
+        "ko": "구성원 검토와 통합",
+        "en": "Member review and integration",
+        "zh": "成员复核与整合"
+      },
+      "detail": {
+        "ko": "PR 2–7의 누적 의존성을 확인하고 다른 구성원의 검토 후 merge commit으로 통합한다.",
+        "en": "Check stacked dependencies of PRs 2–7; another member reviews before merge commits.",
+        "zh": "核对PR 2–7的累积分支依赖，由另一位成员复核后以merge commit整合。"
+      },
+      "status": "pending",
+      "required": true
+    },
+    {
+      "id": "privacy",
+      "owner": "guo03122-commits",
+      "title": {
+        "ko": "개인정보 예산 범위",
+        "en": "Privacy accounting scope",
+        "zh": "隐私预算范围"
+      },
+      "detail": {
+        "ko": "반올림 전 ε와 δ, 보호 단위 및 튜닝과 반복 공개의 합성 범위를 확인한다.",
+        "en": "Verify unrounded ε, δ, privacy unit and composition across tuning and repeated releases.",
+        "zh": "核查未舍入ε、δ、保护单位及调参与重复发布的累计范围。"
+      },
+      "status": "pending",
+      "required": true
+    },
+    {
+      "id": "ethics",
+      "owner": "fanrunkun1",
+      "title": {
+        "ko": "기관 윤리 판단",
+        "en": "Institutional ethics determination",
+        "zh": "机构伦理意见"
+      },
+      "detail": {
+        "ko": "기관의 실제 판단을 확인하고 적용되는 승인 또는 면제 근거를 기록한다. 모의 문서는 승인으로 쓰지 않는다.",
+        "en": "Obtain the institutional determination and record any applicable approval or exemption; mock documents are not approval.",
+        "zh": "获取机构实际意见，记录适用的审批或豁免依据；模拟文书不作为真实批准。"
+      },
+      "status": "pending",
+      "required": true
+    },
+    {
+      "id": "authors",
+      "owner": "kimeg02",
+      "title": {
+        "ko": "저자 정보와 기여 확인",
+        "en": "Author details and contributions",
+        "zh": "作者资料与贡献确认"
+      },
+      "detail": {
+        "ko": "4명 저자가 소속, 학위, ORCID, 기여와 교신저자를 직접 확인한다. 개인정보는 공개 페이지에 입력하지 않는다.",
+        "en": "All four authors confirm affiliations, degrees, ORCID, contributions and corresponding author; keep personal details off this public page.",
+        "zh": "四位作者确认单位、学位、ORCID、贡献及通讯作者；个人资料不填写在公开页面。"
+      },
+      "status": "pending",
+      "required": true
+    },
+    {
+      "id": "availability",
+      "owner": "jasonventus",
+      "title": {
+        "ko": "자료 및 코드 가용성",
+        "en": "Data and code availability",
+        "zh": "数据及代码可用性"
+      },
+      "detail": {
+        "ko": "공개할 코드와 결과 범위를 합의하고 데이터 허가와 재현 명령을 기록한다.",
+        "en": "Agree the code and result release scope; document data permissions and reproduction commands.",
+        "zh": "确认代码与结果公开范围，记录数据许可与复现命令。"
+      },
+      "status": "pending",
+      "required": true
+    },
+    {
+      "id": "data_audit",
+      "owner": "fanrunkun1",
+      "title": {
+        "ko": "데이터 분할과 중복 근거",
+        "en": "Data split and overlap evidence",
+        "zh": "数据划分及重叠证据"
+      },
+      "detail": {
+        "ko": "병변 중복 제외 분석과 Derma 중복 근거를 고정 커밋 및 실행 파일에 연결하고 원 테스트와 제외 결과를 병기한다.",
+        "en": "Link lesion-exclusion and Derma-overlap audits to fixed commits and result files; show original and exclusion results together.",
+        "zh": "将病变排除分析与Derma重叠记录连接到固定提交和结果文件，并列展示完整测试与排除重叠结果。"
+      },
+      "status": "pending",
+      "required": true
+    },
+    {
+      "id": "controls",
+      "owner": "fanrunkun1",
+      "title": {
+        "ko": "후속 원인 분리 대조",
+        "en": "Follow-up causal controls",
+        "zh": "后续因素分离对照"
+      },
+      "detail": {
+        "ko": "추가 연구 시 고정 설정의 무클리핑 무잡음, 클리핑만, 클리핑과 잡음 대조를 먼저 설계한다. 기존 연구의 완료 결과가 아니다.",
+        "en": "For follow-up research, first plan fixed-setting controls with no clipping/no noise, clipping only, and clipping plus noise. Not a completed experiment.",
+        "zh": "后续研究先设计固定配置下无裁剪无噪声、仅裁剪、裁剪加噪声对照；不标记为已完成实验。"
+      },
+      "status": "pending",
+      "required": false
+    }
+  ],
+  "sources": [
+    {
+      "title": {
+        "ko": "공개 결과 원본",
+        "en": "Public result snapshot",
+        "zh": "公开结果原始版本"
+      },
+      "url": "https://github.com/jasonventus/medfl/blob/fe80cc9133e3deda43ffbde5f15fcf91f1308da1/tools/results_data.py"
+    },
+    {
+      "title": {
+        "ko": "연구 PR 7 로그인 필요",
+        "en": "Research PR 7 sign in required",
+        "zh": "研究PR 7 需要登录"
+      },
+      "url": "https://github.com/jasonventus/healthcare-ai-project05/pull/7"
+    },
+    {
+      "title": {
+        "ko": "이전 웹사이트 전체",
+        "en": "Complete previous website",
+        "zh": "前一版完整网站"
+      },
+      "url": "https://github.com/jasonventus/medfl/tree/fe80cc9133e3deda43ffbde5f15fcf91f1308da1"
+    }
+  ],
+  "source_sha256": "79d449f2852213d49a4794658c2b68a14f1ff61b56a2e1471786cf80cb6be896",
+  "iteration": "2026-12-11-evidence-hardening"
+}
