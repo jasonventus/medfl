@@ -76,3 +76,11 @@ English: Reflects Fan Runkun’s Fed-ISIC rounds 2–3 submission. Human review 
 中文：已反映范润堃的 Fed-ISIC 第二、三轮提交，仍待人类复核，详细数值继续留在私有研究库。
 
 [변경 기록 / Update log / 修改日志](RESEARCH_UPDATE_20261103.md)
+
+## Updating the progress page · 진행판 갱신 · 更新进度页
+
+한국어: release-readiness.json을 수정한 뒤 `python sync-release-page.py`로 페이지를 갱신하고 `python sync-release-page.py --check`로 일치 여부를 확인합니다.
+
+English: Edit release-readiness.json, run `python sync-release-page.py`, then `python sync-release-page.py --check`. The page is self-contained and must be synchronized before committing.
+
+中文：修改release-readiness.json后，执行`python sync-release-page.py`同步页面，再执行`python sync-release-page.py --check`确认一致后提交。
